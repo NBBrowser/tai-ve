@@ -106,8 +106,8 @@ Kết quả phải trùng với bảng dưới đây.
 | `NB-Browser-Setup-0.10.0.exe` | `1fdadcc59d4304ee3cf804011324cda86c34ac64dc10a12d68f7db4ca75584ed` |
 | `NB-Browser-Portable-0.10.0.exe` | `777ab81eb428a029c7e9c97f1243804ca2fe9ee2fb6f868f284ea928cb03ce73` |
 | `NB-Browser-0.10.0.AppImage` | `628901114af953c05882f0e16f7862bc6280501bc6ae61d30adbdf0fbb614edc` |
-| `NB-Browser-Huong-dan-su-dung.pdf` | `6329c7a604d732bfc2e5aa6faead76db8ba5b7c936836300644173e95dceb220` |
-| `NB-Browser-Ket-noi-MCP.pdf` | `234103372aa8b973c64d28293cbee99941827c0e7d29caa894f4edf2d1cda329` |
+| `NB-Browser-Huong-dan-su-dung.pdf` | `f6cd13e6c055c5d497c02b215ded53ff8c1cd2e7c556a0038b35e853827b0289` |
+| `NB-Browser-Ket-noi-MCP.pdf` | `0286b3fbdf6ab06bb1ece43f12291fa90933e5807ea58b6f746e691605bfa29d` |
 | `NB-Browser-Dieu-khoan-su-dung.pdf` | `7bf4ea2c8c1ae5e298150ee450dd7a5f41dc33cb2f7792cde5db21df3db824ab` |
 
 Muốn kiểm tra thêm bằng dịch vụ quét virus thì tải file lên
