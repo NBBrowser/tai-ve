@@ -10,13 +10,13 @@ Kho này chỉ dùng để phát hành bản cài. Mã nguồn không nằm ở 
 
 ## Tải về
 
-Phiên bản mới nhất: **0.9.0**
+Phiên bản mới nhất: **0.10.0**
 
 | Hệ điều hành | Bản | Tải |
 |---|---|---|
-| Windows 10 / 11 | Bản cài đặt | [NB-Browser-Setup-0.9.0.exe](https://github.com/NB-Browser/tai-ve/releases/latest/download/NB-Browser-Setup-0.9.0.exe) |
-| Windows 10 / 11 | Bản chạy thẳng, không cài | [NB-Browser-Portable-0.9.0.exe](https://github.com/NB-Browser/tai-ve/releases/latest/download/NB-Browser-Portable-0.9.0.exe) |
-| Linux (Ubuntu, Mint, Debian…) | AppImage | [NB-Browser-0.9.0.AppImage](https://github.com/NB-Browser/tai-ve/releases/latest/download/NB-Browser-0.9.0.AppImage) |
+| Windows 10 / 11 | Bản cài đặt | [NB-Browser-Setup-0.10.0.exe](https://github.com/NBBrowser/tai-ve/releases/latest/download/NB-Browser-Setup-0.10.0.exe) |
+| Windows 10 / 11 | Bản chạy thẳng, không cài | [NB-Browser-Portable-0.10.0.exe](https://github.com/NBBrowser/tai-ve/releases/latest/download/NB-Browser-Portable-0.10.0.exe) |
+| Linux (Ubuntu, Mint, Debian…) | AppImage | [NB-Browser-0.10.0.AppImage](https://github.com/NBBrowser/tai-ve/releases/latest/download/NB-Browser-0.10.0.AppImage) |
 
 Bản **Miễn phí** dùng được ngay sau khi cài, tối đa 3 hồ sơ, không giới hạn thời
 gian. Cần nhiều hồ sơ hơn thì liên hệ để lấy mã bản quyền.
@@ -51,8 +51,8 @@ gắn vào menu Start và tự nâng cấp dễ hơn.
 Tải file AppImage, cấp quyền chạy rồi mở:
 
 ```bash
-chmod +x NB-Browser-0.9.0.AppImage
-./NB-Browser-0.9.0.AppImage
+chmod +x NB-Browser-0.10.0.AppImage
+./NB-Browser-0.10.0.AppImage
 ```
 
 Muốn gọn thì chuyển vào một thư mục cố định, ví dụ `~/Apps`, rồi tạo lối tắt từ
@@ -64,7 +64,7 @@ Khi có bản mới, **phải dùng `mv`, không dùng `cp`**. Linux không cho 
 file đang chạy, `cp` sẽ báo `Text file busy` và bản cũ vẫn nguyên:
 
 ```bash
-mv -f ~/Tải\ về/NB-Browser-0.9.0.AppImage ~/Apps/NB-Browser.AppImage
+mv -f ~/Tải\ về/NB-Browser-0.10.0.AppImage ~/Apps/NB-Browser.AppImage
 ```
 
 Rồi thoát hẳn app và mở lại.
@@ -75,9 +75,9 @@ Rồi thoát hẳn app và mở lại.
 
 | Tài liệu | Nội dung |
 |---|---|
-| [Hướng dẫn sử dụng](https://github.com/NB-Browser/tai-ve/releases/latest/download/NB-Browser-Huong-dan-su-dung.pdf) | Toàn bộ tính năng, từ tạo hồ sơ tới dựng luồng RPA |
-| [Kết nối MCP](https://github.com/NB-Browser/tai-ve/releases/latest/download/NB-Browser-Ket-noi-MCP.pdf) | Cắm NB Browser vào Claude, Cursor, ChatGPT, OpenClaw |
-| [Điều khoản sử dụng](https://github.com/NB-Browser/tai-ve/releases/latest/download/NB-Browser-Dieu-khoan-su-dung.pdf) | Điều khoản bản quyền và trách nhiệm |
+| [Hướng dẫn sử dụng](https://github.com/NBBrowser/tai-ve/releases/latest/download/NB-Browser-Huong-dan-su-dung.pdf) | Toàn bộ tính năng, từ tạo hồ sơ tới dựng luồng RPA |
+| [Kết nối MCP](https://github.com/NBBrowser/tai-ve/releases/latest/download/NB-Browser-Ket-noi-MCP.pdf) | Cắm NB Browser vào Claude, Cursor, ChatGPT, OpenClaw |
+| [Điều khoản sử dụng](https://github.com/NBBrowser/tai-ve/releases/latest/download/NB-Browser-Dieu-khoan-su-dung.pdf) | Điều khoản bản quyền và trách nhiệm |
 
 ---
 
@@ -88,26 +88,26 @@ So mã băm để chắc file không bị sửa trên đường truyền.
 **Windows** (PowerShell):
 
 ```powershell
-Get-FileHash .\NB-Browser-Setup-0.9.0.exe -Algorithm SHA256
+Get-FileHash .\NB-Browser-Setup-0.10.0.exe -Algorithm SHA256
 ```
 
 **Linux / macOS**:
 
 ```bash
-sha256sum NB-Browser-Setup-0.9.0.exe
+sha256sum NB-Browser-Setup-0.10.0.exe
 ```
 
 Kết quả phải trùng với bảng dưới đây.
 
-### SHA-256 phiên bản 0.9.0
+### SHA-256 phiên bản 0.10.0
 
 | File | SHA-256 |
 |---|---|
-| `NB-Browser-Setup-0.9.0.exe` | `c2d5d4bbda31e98271cef27d4ada47d2acddd9b3de0f75e888bc0d90d4b5338d` |
-| `NB-Browser-Portable-0.9.0.exe` | `e74bcced2a1a476e381a07b84473280ae25baeca3b5328b94d3d4c3cb6f3a721` |
-| `NB-Browser-0.9.0.AppImage` | `edfef6e49ab67c1523cee2c9b69d605f6a9cb418e0f69082b6331fbaf02d32d1` |
+| `NB-Browser-Setup-0.10.0.exe` | `1fdadcc59d4304ee3cf804011324cda86c34ac64dc10a12d68f7db4ca75584ed` |
+| `NB-Browser-Portable-0.10.0.exe` | `777ab81eb428a029c7e9c97f1243804ca2fe9ee2fb6f868f284ea928cb03ce73` |
+| `NB-Browser-0.10.0.AppImage` | `628901114af953c05882f0e16f7862bc6280501bc6ae61d30adbdf0fbb614edc` |
 | `NB-Browser-Huong-dan-su-dung.pdf` | `6329c7a604d732bfc2e5aa6faead76db8ba5b7c936836300644173e95dceb220` |
-| `NB-Browser-Ket-noi-MCP.pdf` | `ed7cfd0c52f5967678899fc8edcc1deff0d018993a17c2d5b69b147c071f1e91` |
+| `NB-Browser-Ket-noi-MCP.pdf` | `234103372aa8b973c64d28293cbee99941827c0e7d29caa894f4edf2d1cda329` |
 | `NB-Browser-Dieu-khoan-su-dung.pdf` | `7bf4ea2c8c1ae5e298150ee450dd7a5f41dc33cb2f7792cde5db21df3db824ab` |
 
 Muốn kiểm tra thêm bằng dịch vụ quét virus thì tải file lên
