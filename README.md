@@ -10,13 +10,13 @@ Kho này chỉ dùng để phát hành bản cài. Mã nguồn không nằm ở 
 
 ## Tải về
 
-Phiên bản mới nhất: **0.10.0**
+Phiên bản mới nhất: **0.11.0**
 
 | Hệ điều hành | Bản | Tải |
 |---|---|---|
-| Windows 10 / 11 | Bản cài đặt | [NB-Browser-Setup-0.10.0.exe](https://github.com/NBBrowser/tai-ve/releases/latest/download/NB-Browser-Setup-0.10.0.exe) |
-| Windows 10 / 11 | Bản chạy thẳng, không cài | [NB-Browser-Portable-0.10.0.exe](https://github.com/NBBrowser/tai-ve/releases/latest/download/NB-Browser-Portable-0.10.0.exe) |
-| Linux (Ubuntu, Mint, Debian…) | AppImage | [NB-Browser-0.10.0.AppImage](https://github.com/NBBrowser/tai-ve/releases/latest/download/NB-Browser-0.10.0.AppImage) |
+| Windows 10 / 11 | Bản cài đặt | [NB-Browser-Setup-0.11.0.exe](https://github.com/NBBrowser/tai-ve/releases/latest/download/NB-Browser-Setup-0.11.0.exe) |
+| Windows 10 / 11 | Bản chạy thẳng, không cài | [NB-Browser-Portable-0.11.0.exe](https://github.com/NBBrowser/tai-ve/releases/latest/download/NB-Browser-Portable-0.11.0.exe) |
+| Linux (Ubuntu, Mint, Debian…) | AppImage | [NB-Browser-0.11.0.AppImage](https://github.com/NBBrowser/tai-ve/releases/latest/download/NB-Browser-0.11.0.AppImage) |
 
 Bản **Miễn phí** dùng được ngay sau khi cài, tối đa 3 hồ sơ, không giới hạn thời
 gian. Cần nhiều hồ sơ hơn thì liên hệ để lấy mã bản quyền.
@@ -51,8 +51,8 @@ gắn vào menu Start và tự nâng cấp dễ hơn.
 Tải file AppImage, cấp quyền chạy rồi mở:
 
 ```bash
-chmod +x NB-Browser-0.10.0.AppImage
-./NB-Browser-0.10.0.AppImage
+chmod +x NB-Browser-0.11.0.AppImage
+./NB-Browser-0.11.0.AppImage
 ```
 
 Muốn gọn thì chuyển vào một thư mục cố định, ví dụ `~/Apps`, rồi tạo lối tắt từ
@@ -64,7 +64,7 @@ Khi có bản mới, **phải dùng `mv`, không dùng `cp`**. Linux không cho 
 file đang chạy, `cp` sẽ báo `Text file busy` và bản cũ vẫn nguyên:
 
 ```bash
-mv -f ~/Tải\ về/NB-Browser-0.10.0.AppImage ~/Apps/NB-Browser.AppImage
+mv -f ~/Tải\ về/NB-Browser-0.11.0.AppImage ~/Apps/NB-Browser.AppImage
 ```
 
 Rồi thoát hẳn app và mở lại.
@@ -88,25 +88,25 @@ So mã băm để chắc file không bị sửa trên đường truyền.
 **Windows** (PowerShell):
 
 ```powershell
-Get-FileHash .\NB-Browser-Setup-0.10.0.exe -Algorithm SHA256
+Get-FileHash .\NB-Browser-Setup-0.11.0.exe -Algorithm SHA256
 ```
 
 **Linux / macOS**:
 
 ```bash
-sha256sum NB-Browser-Setup-0.10.0.exe
+sha256sum NB-Browser-Setup-0.11.0.exe
 ```
 
 Kết quả phải trùng với bảng dưới đây.
 
-### SHA-256 phiên bản 0.10.0
+### SHA-256 phiên bản 0.11.0
 
 | File | SHA-256 |
 |---|---|
-| `NB-Browser-Setup-0.10.0.exe` | `1fdadcc59d4304ee3cf804011324cda86c34ac64dc10a12d68f7db4ca75584ed` |
-| `NB-Browser-Portable-0.10.0.exe` | `777ab81eb428a029c7e9c97f1243804ca2fe9ee2fb6f868f284ea928cb03ce73` |
-| `NB-Browser-0.10.0.AppImage` | `628901114af953c05882f0e16f7862bc6280501bc6ae61d30adbdf0fbb614edc` |
-| `NB-Browser-Huong-dan-su-dung.pdf` | `f6cd13e6c055c5d497c02b215ded53ff8c1cd2e7c556a0038b35e853827b0289` |
+| `NB-Browser-Setup-0.11.0.exe` | `aab34628620d0cb2f9cfb3340dd8daa1d07bbded72f29c642b5827c9e6bede9d` |
+| `NB-Browser-Portable-0.11.0.exe` | `f324111dc26c68037d3ed3ef30092c8ef405e8f7fdb039f02cec0f49ea7e725f` |
+| `NB-Browser-0.11.0.AppImage` | `92eb0b77c4983cf82eec783f8fc57e6742bac7918b365c238c12e091f010c814` |
+| `NB-Browser-Huong-dan-su-dung.pdf` | `f2d7d95787e354671a4514f2af62f6559dd1726548ccf071d6cd29e56862585c` |
 | `NB-Browser-Ket-noi-MCP.pdf` | `0286b3fbdf6ab06bb1ece43f12291fa90933e5807ea58b6f746e691605bfa29d` |
 | `NB-Browser-Dieu-khoan-su-dung.pdf` | `7bf4ea2c8c1ae5e298150ee450dd7a5f41dc33cb2f7792cde5db21df3db824ab` |
 
